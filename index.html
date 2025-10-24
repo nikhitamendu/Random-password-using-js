@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <p>Generated password is:<span id="showPassword"></span></p>
+    <button onclick="generatedPassword()">Generate</button>
+    <script>
+        // let passwordList="abcdefghijklmnopqrstuvwxyz@#&%!"
+        // for (i=0;i<=6;i++){
+        //     let randomNumber=Math.floor(Math.random()*passwordList.length)
+        //     let randomCharacter=passwordList.charAt(randomNumber)
+        //     console.log(randomCharacter)
+        // }      >>>>console lo string format vastadi 
+        //for coming in one line we use array
+        function generatedPassword() {
+            let passwordList = "abcdefghijklmnopqrstuvwxyz@#&%!", password = []
+            for (i = 0; i <= 6; i++) {
+                let randomNumber = Math.floor(Math.random() * passwordList.length)
+                let randomCharacter = passwordList.charAt(randomNumber)
+                // console.log(randomCharacter)
+                password.push(randomCharacter)
+            }
+            password = password.join("") //for joining the chracters
+            console.log(password)
+            password = document.getElementById("showPassword").innerHTML = password
+        }
+    </script>
+</body>
+
+</html>
